@@ -33,7 +33,12 @@ I build practical software solutions and web applications with a focus on clean 
 
 ## 📌 Projects
 
-Check out my repositories to see the projects I've built and the code behind them. More projects are on the way.
+- ✨ [AI Caption Generator](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/ai-caption-generator) — Facebook captions, titles & hashtags
+- 🤖 [AI Chatbot](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/ai-chatbot) — AI assistant chatbot
+- 📄 [AI Resume Analyzer](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/ai-resume-analyzer) — resume score & tips
+- 💰 [Smart Expense Tracker](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/smart-expense-tracker) — expenses with smart insights
+- 📖 [AI Story Generator](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/ai-story-generator) — stories in English & Roman Urdu
+- 🌐 [Portfolio Website](https://github.com/rb-tech-512/rb-tech-portfolio)
 
 ## 🤝 Connect With Me
 

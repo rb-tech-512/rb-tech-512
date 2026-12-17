@@ -1,6 +1,6 @@
 # Hi there, I'm RB Tech 👋
 
-### Software Developer | Web Development | Software Engineering
+### Software Engineering Graduate | Software Developer | Web Development
 
 I build practical software solutions and web applications with a focus on clean code, functional design, and user-friendly experiences.
 
@@ -8,6 +8,7 @@ I build practical software solutions and web applications with a focus on clean 
 
 ## 👨‍💻 About Me
 
+- 🎓 Software Engineering graduate
 - 💻 I work on web development and practical software solutions
 - 🛠️ I enjoy building and improving digital products
 - ⚙️ I'm interested in automation and tools that solve real problems

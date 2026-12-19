@@ -33,16 +33,21 @@ I build practical software solutions and web applications with a focus on clean 
 
 ## 📌 Projects
 
-- ✨ [AI Caption Generator](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/ai-caption-generator) — Facebook captions, titles & hashtags
-- 🤖 [AI Chatbot](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/ai-chatbot) — AI assistant chatbot
-- 📄 [AI Resume Analyzer](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/ai-resume-analyzer) — resume score & tips
-- 💰 [Smart Expense Tracker](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/smart-expense-tracker) — expenses with smart insights
-- 📖 [AI Story Generator](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/ai-story-generator) — stories in English & Roman Urdu
-- 🌐 [Portfolio Website](https://github.com/rb-tech-512/rb-tech-portfolio)
+- 🎙️ [Jafri Voice Cloner](https://rb-tech-512.github.io/rb-tech-portfolio/voice-cloner/#demo) — voice cloning and text-to-speech web app
+- 🎬 [Jafri Clips Generate](https://rb-tech-512.github.io/rb-tech-portfolio/clips-generate/#demo) — AI clips generation web app
+- ✨ [AI Caption Generator](https://rb-tech-512.github.io/rb-tech-portfolio/projects/ai-caption-generator/) — Facebook captions, titles & hashtags ([code](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/ai-caption-generator))
+- 🤖 [AI Chatbot](https://rb-tech-512.github.io/rb-tech-portfolio/projects/ai-chatbot/) — AI assistant chatbot ([code](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/ai-chatbot))
+- 📄 [AI Resume Analyzer](https://rb-tech-512.github.io/rb-tech-portfolio/projects/ai-resume-analyzer/) — resume score & tips ([code](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/ai-resume-analyzer))
+- 💰 [Smart Expense Tracker](https://rb-tech-512.github.io/rb-tech-portfolio/projects/smart-expense-tracker/) — expenses with smart insights ([code](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/smart-expense-tracker))
+- 📖 [AI Story Generator](https://rb-tech-512.github.io/rb-tech-portfolio/projects/ai-story-generator/) — stories in English & Roman Urdu ([code](https://github.com/rb-tech-512/rb-tech-portfolio/tree/main/projects/ai-story-generator))
+- 🌐 [Portfolio Website](https://rb-tech-512.github.io/rb-tech-portfolio/) — live portfolio ([code](https://github.com/rb-tech-512/rb-tech-portfolio))
+- 📄 [My Resume](https://rb-tech-512.github.io/rb-tech-portfolio/resume.html)
 
 ## 🤝 Connect With Me
 
 [![GitHub](https://img.shields.io/badge/GitHub-rb--tech--512-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rb-tech-512)
+
+📧 Email: rbjafri4@gmail.com
 
 ---
 
